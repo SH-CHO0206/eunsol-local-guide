@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="지역 축제 및 계절 행사 일러스트">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9EEFB"/>
+      <stop offset="55%" stop-color="#FFF4E6"/>
+      <stop offset="100%" stop-color="#FFE8D6"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7EFE2"/>
+      <stop offset="100%" stop-color="#EFE3D0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE082" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFE082" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky)"/>
+
+  <!-- Soft distant hills -->
+  <path d="M0 390 Q180 310 380 365 T800 355 L800 600 L0 600 Z" fill="#C9E6D8"/>
+  <path d="M0 420 Q240 365 490 405 T800 395 L800 600 L0 600 Z" fill="#A6D9C7"/>
+
+  <!-- Plaza ground -->
+  <path d="M0 445 Q400 420 800 445 L800 600 L0 600 Z" fill="url(#ground)"/>
+
+  <!-- Festive string lights & bunting -->
+  <path d="M20 95 Q400 205 780 95" fill="none" stroke="#8C7A6B" stroke-width="3"/>
+  <path d="M40 160 Q400 255 760 160" fill="none" stroke="#8C7A6B" stroke-width="2.5"/>
+
+  <!-- Bunting flags -->
+  <polygon points="90,115 135,128 105,165" fill="#FF8A75"/>
+  <polygon points="165,135 212,145 184,184" fill="#63C5B0"/>
+  <polygon points="245,150 295,156 268,196" fill="#FFD166"/>
+  <polygon points="330,159 380,162 355,203" fill="#7CC4FA"/>
+  <polygon points="415,162 465,159 440,203" fill="#FF8A75"/>
+  <polygon points="500,156 550,150 525,196" fill="#63C5B0"/>
+  <polygon points="585,145 632,135 612,184" fill="#FFD166"/>
+  <polygon points="665,128 710,115 695,165" fill="#7CC4FA"/>
+
+  <!-- Warm glowing paper lanterns -->
+  <g>
+    <circle cx="150" cy="205" r="34" fill="url(#glow)"/>
+    <ellipse cx="150" cy="205" rx="18" ry="22" fill="#FF9F7A" stroke="#E06D53" stroke-width="2"/>
+    <circle cx="310" cy="228" r="34" fill="url(#glow)"/>
+    <ellipse cx="310" cy="228" rx="18" ry="22" fill="#FFD166" stroke="#E2A83B" stroke-width="2"/>
+    <circle cx="490" cy="228" r="34" fill="url(#glow)"/>
+    <ellipse cx="490" cy="228" rx="18" ry="22" fill="#81D4C4" stroke="#47A896" stroke-width="2"/>
+    <circle cx="650" cy="205" r="34" fill="url(#glow)"/>
+    <ellipse cx="650" cy="205" rx="18" ry="22" fill="#FF9F7A" stroke="#E06D53" stroke-width="2"/>
+  </g>
+
+  <!-- Central festive outdoor stage / pavilion -->
+  <g transform="translate(275,280)">
+    <rect x="20" y="70" width="210" height="105" rx="12" fill="#FFFDF9" stroke="#D9C7B2" stroke-width="3"/>
+    <path d="M0 78 Q125 18 250 78 Z" fill="#FF8A75"/>
+    <path d="M18 78 Q125 32 232 78 Z" fill="#FFA48E"/>
+    <rect x="48" y="96" width="154" height="79" rx="8" fill="#E8F4FD"/>
+    <!-- Decorative winter tree inside stage -->
+    <polygon points="125,104 95,152 155,152" fill="#4DB89C"/>
+    <polygon points="125,122 100,164 150,164" fill="#3BA489"/>
+    <circle cx="125" cy="102" r="7" fill="#FFD166"/>
+    <circle cx="115" cy="132" r="4" fill="#FF8A75"/>
+    <circle cx="136" cy="146" r="4" fill="#FFD166"/>
+  </g>
+
+  <!-- Left festival booth -->
+  <g transform="translate(75,335)">
+    <rect x="12" y="45" width="136" height="82" rx="10" fill="#FFFDF9" stroke="#D9C7B2" stroke-width="3"/>
+    <path d="M0 50 L160 50 L146 18 L14 18 Z" fill="#63C5B0"/>
+    <rect x="26" y="78" width="108" height="12" rx="6" fill="#E8C39E"/>
+    <circle cx="55" cy="68" r="9" fill="#FF8A75"/>
+    <circle cx="80" cy="68" r="9" fill="#FFD166"/>
+    <circle cx="105" cy="68" r="9" fill="#7CC4FA"/>
+  </g>
+
+  <!-- Right festival booth -->
+  <g transform="translate(565,335)">
+    <rect x="12" y="45" width="136" height="82" rx="10" fill="#FFFDF9" stroke="#D9C7B2" stroke-width="3"/>
+    <path d="M0 50 L160 50 L146 18 L14 18 Z" fill="#7CC4FA"/>
+    <rect x="26" y="78" width="108" height="12" rx="6" fill="#E8C39E"/>
+    <circle cx="55" cy="68" r="9" fill="#FFD166"/>
+    <circle cx="80" cy="68" r="9" fill="#FF8A75"/>
+    <circle cx="105" cy="68" r="9" fill="#63C5B0"/>
+  </g>
+
+  <!-- Cute trees -->
+  <g fill="#6EC2A9">
+    <circle cx="55" cy="365" r="28"/>
+    <circle cx="745" cy="360" r="30"/>
+  </g>
+  <rect x="51" y="388" width="8" height="36" rx="4" fill="#B08968"/>
+  <rect x="741" y="385" width="8" height="38" rx="4" fill="#B08968"/>
+
+  <!-- Gentle winter sparkles / snowflakes -->
+  <g fill="#FFFFFF" opacity="0.9">
+    <circle cx="110" cy="68" r="4"/>
+    <circle cx="220" cy="52" r="5"/>
+    <circle cx="380" cy="76" r="4"/>
+    <circle cx="540" cy="58" r="5"/>
+    <circle cx="690" cy="74" r="4"/>
+    <circle cx="260" cy="270" r="3.5"/>
+    <circle cx="555" cy="275" r="3.5"/>
+    <circle cx="420" cy="115" r="4.5"/>
+  </g>
+</svg>

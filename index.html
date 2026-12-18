@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>은솔이의 우리 동네 나들이</title>
+  <meta name="description" content="서초동에서 차로 2시간 이내, 88개 지자체의 어린이 체험·축제·도서관·공공예약을 한눈에 모아 보는 은솔이네 나들이 안내판" />
+  <meta name="theme-color" content="#FFFBF5" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎈%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#results">결과 바로 보기</a>
+
+  <!-- ───────── 히어로 ───────── -->
+  <header class="hero">
+    <div class="hero__inner">
+      <div class="hero__text">
+        <p class="hero__eyebrow">🎈 오늘은 어디로 놀러 갈까?</p>
+        <h1 class="hero__title">은솔이의<br /><span>우리 동네 나들이</span></h1>
+        <p class="hero__sub">
+          <strong>서초동</strong>에서 출발해 차로 <strong>2시간 이내</strong>에 닿는 지자체의
+          어린이 체험 · 축제 · 도서관 · 공공예약 소식을 매일 아침 모아 두었어요.
+        </p>
+        <ul class="hero__badges" aria-label="요약 정보">
+          <li class="badge badge--sky"><span class="badge__icon" aria-hidden="true">🗺️</span><span>지자체 <b id="statRegions">–</b>곳</span></li>
+          <li class="badge badge--coral"><span class="badge__icon" aria-hidden="true">🎠</span><span>등록된 활동 <b id="statActivities">–</b>개</span></li>
+          <li class="badge badge--mint"><span class="badge__icon" aria-hidden="true">☀️</span><span>업데이트 <b id="statUpdated">불러오는 중…</b></span></li>
+        </ul>
+        <p class="hero__note" id="updateNote">매일 오전 7시에 새 소식이 도착해요.</p>
+      </div>
+      <figure class="hero__art">
+        <img src="assets/hero-eunsol.jpg" alt="벚꽃 핀 공원길을 엄마 아빠와 손잡고 걷는 은솔이 일러스트" width="1344" height="756" fetchpriority="high" />
+        <figcaption class="hero__tag">📍 서초동 출발</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- ───────── 카테고리 일러스트 칩 ───────── -->
+    <section class="cats" aria-labelledby="catsTitle">
+      <h2 id="catsTitle" class="section-title">무엇을 하고 싶어요?</h2>
+      <div class="cats__row" id="categoryChips" role="radiogroup" aria-label="카테고리 선택"></div>
+    </section>
+
+    <!-- ───────── 컨트롤 패널 ───────── -->
+    <section class="panel" aria-labelledby="panelTitle">
+      <h2 id="panelTitle" class="sr-only">지역·조건 고르기</h2>
+
+      <div class="panel__grid">
+        <label class="field">
+          <span class="field__label">🏙️ 시·도</span>
+          <select id="sidoSelect" class="select"></select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">🏡 시·군·구</span>
+          <select id="sigunguSelect" class="select"></select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">🚗 서초동에서 걸리는 시간</span>
+          <select id="timeSelect" class="select">
+            <option value="0">전체 (2시간 이내)</option>
+            <option value="30">30분 이내</option>
+            <option value="60">1시간 이내</option>
+            <option value="90">1시간 30분 이내</option>
+            <option value="120">2시간 이내</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">🎨 카테고리</span>
+          <select id="categorySelect" class="select"></select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">🔀 정렬</span>
+          <select id="sortSelect" class="select">
+            <option value="near">서초동에서 가까운 순</option>
+            <option value="name">지역 가나다 순</option>
+            <option value="deadline">마감 임박 순</option>
+            <option value="recent">최신 업데이트 순</option>
+          </select>
+        </label>
+
+        <label class="field field--search">
+          <span class="field__label">🔍 찾아보기</span>
+          <span class="search">
+            <input id="searchInput" class="search__input" type="search" placeholder="눈썰매, 박물관, 그림책…" autocomplete="off" />
+          </span>
+        </label>
+      </div>
+
+      <div class="panel__bottom">
+        <div class="toggles">
+          <label class="switch">
+            <input type="checkbox" id="kidsToggle" />
+            <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+            <span class="switch__text">👶 영유아·어린이 추천만 보기</span>
+          </label>
+          <label class="switch">
+            <input type="checkbox" id="favToggle" />
+            <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+            <span class="switch__text">💖 은솔이 찜 목록만 보기 <b class="fav-count" id="favCount">0</b></span>
+          </label>
+        </div>
+        <button type="button" class="btn btn--ghost" id="resetBtn">↺ 처음부터 다시 고르기</button>
+      </div>
+    </section>
+
+    <!-- ───────── 결과 영역 ───────── -->
+    <section class="results" id="results" aria-live="polite">
+      <div class="results__head">
+        <p class="results__count" id="resultCount">소식을 불러오는 중이에요…</p>
+        <div class="results__tools">
+          <p class="colsort-note" id="colSortNote" hidden></p>
+          <div class="view-toggle" role="tablist" aria-label="보기 방식">
+            <button type="button" role="tab" class="view-toggle__btn" data-view="table" id="viewTable">📋 표로 보기</button>
+            <button type="button" role="tab" class="view-toggle__btn" data-view="card" id="viewCard">🖼️ 이미지 카드로 보기</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="portalTop"></div>
+
+      <div id="tableView" class="table-wrap" hidden>
+        <table class="table">
+          <thead>
+            <tr>
+              <th scope="col" class="col-thumb"><span class="sr-only">썸네일</span></th>
+              <th scope="col" class="col-region"><button type="button" class="th-btn" data-sort="region">지역 <small>시·도 / 시·군·구</small><i aria-hidden="true"></i></button></th>
+              <th scope="col" class="col-time"><button type="button" class="th-btn" data-sort="time">서초동 소요시간<i aria-hidden="true"></i></button></th>
+              <th scope="col" class="col-cat"><button type="button" class="th-btn" data-sort="category">카테고리<i aria-hidden="true"></i></button></th>
+              <th scope="col" class="col-title"><button type="button" class="th-btn" data-sort="title">프로그램·서비스명<i aria-hidden="true"></i></button></th>
+              <th scope="col" class="col-period"><button type="button" class="th-btn" data-sort="period">운영기간<i aria-hidden="true"></i></button></th>
+              <th scope="col" class="col-fee"><button type="button" class="th-btn" data-sort="fee">요금<i aria-hidden="true"></i></button></th>
+              <th scope="col" class="col-act"><button type="button" class="th-btn" data-sort="fav">예약 / 찜<i aria-hidden="true"></i></button></th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <div id="cardView" class="cards" hidden></div>
+
+      <div id="emptyState" class="empty" hidden>
+        <img src="assets/cat-nature.jpg" alt="" class="empty__img" />
+        <p class="empty__title">앗, 조건에 맞는 나들이가 아직 없어요</p>
+        <p class="empty__desc">시간 범위를 넓히거나 다른 카테고리를 골라 볼까요? 아래 공식 포털에서도 바로 찾아볼 수 있어요.</p>
+      </div>
+
+      <div id="portalBottom"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>🧺 은솔이네 가족 나들이 안내판 · 데이터는 <span id="footCollector">Gemini</span>가 <span id="footSchedule">매일 오전 7시</span>에 모아 와요.</p>
+    <p class="footer__small">운영 시간·요금·예약 조건은 바뀔 수 있어요. 출발 전에 꼭 공식 홈페이지에서 한 번 더 확인해 주세요. 소요시간은 평상시 자가용 기준 예상치예요.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
