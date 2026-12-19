@@ -30,7 +30,7 @@
 
 ### 선택: 다른 모델 쓰기
 
-기본 모델은 `gemini-2.5-flash`예요. 실패하면 `gemini-2.5-flash-lite`로 한 번 더 시도해요.
+실행할 때마다 이 API 키로 쓸 수 있는 최신 Flash 모델을 자동으로 골라요. 실패하면 다음 Flash → Flash-Lite 순서로 다시 시도해요.
 모델을 바꾸려면 **Settings → Secrets and variables → Actions → Variables**에 `GEMINI_MODEL`을 추가하면 돼요.
 
 ## 수집 규칙

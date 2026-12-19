@@ -23,9 +23,7 @@ const REGIONS_PATH = path.join(BASE, "data", "regions.json");
 const ACTIVITIES_PATH = path.join(BASE, "data", "activities.json");
 
 const API_KEY = process.env.GEMINI_API_KEY;
-const MODELS = [process.env.GEMINI_MODEL || "gemini-2.5-flash", "gemini-2.5-flash-lite"].filter(
-  (m, i, a) => m && a.indexOf(m) === i
-);
+let MODELS = []; // 실행할 때 사용 가능한 모델을 직접 조회해서 정해요 (pickModels)
 const DRY_RUN = process.env.DRY_RUN === "1";
 const CALL_GAP_MS = 7000; // 무료 등급 분당 호출 제한을 넉넉히 피하기
 const MAX_PER_BATCH = 8;
@@ -129,8 +127,37 @@ ${knownTitles.length ? knownTitles.map((t) => `  · ${t}`).join("\n") : "  (없�
 ]`;
 }
 
+// 이 API 키로 쓸 수 있는 Gemini 모델을 조회해서 최신 Flash → Flash-Lite 순으로 고르기
+async function pickModels() {
+  const wanted = process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL.replace(/^models\//, "")] : [];
+  let available = [];
+  try {
+    const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000", {
+      headers: { "x-goog-api-key": API_KEY },
+      signal: AbortSignal.timeout(30_000),
+    });
+    const body = await res.text();
+    if (!res.ok) throw new Error(`모델 목록 조회 실패 HTTP ${res.status}: ${body.slice(0, 300)}`);
+    const json = JSON.parse(body);
+    available = (json.models || [])
+      .filter((m) => (m.supportedGenerationMethods || []).includes("generateContent"))
+      .map((m) => String(m.name).replace(/^models\//, ""));
+  } catch (err) {
+    log(`⚠️  ${err.message}`);
+  }
+  const ver = (n) => Number((n.match(/^gemini-(\d+(?:\.\d+)?)/) || [])[1] || 0);
+  const stable = (re) =>
+    available.filter((n) => re.test(n)).sort((a, b) => ver(b) - ver(a));
+  const flash = stable(/^gemini-\d+(\.\d+)?-flash$/);
+  const lite = stable(/^gemini-\d+(\.\d+)?-flash-lite$/);
+  const picked = [...wanted, ...flash.slice(0, 2), ...lite.slice(0, 1)].filter((m, i, a) => m && a.indexOf(m) === i);
+  log(`🧠 사용 가능한 Flash 모델: ${[...flash, ...lite].join(", ") || "(조회 실패)"}`);
+  return picked.length ? picked : ["gemini-flash-latest", "gemini-flash-lite-latest"];
+}
+
 async function callGemini(prompt) {
   let lastErr;
+  const errors = [];
   for (const model of MODELS) {
     for (let attempt = 1; attempt <= 3; attempt++) {
       try {
@@ -150,7 +177,8 @@ async function callGemini(prompt) {
         const body = await res.text();
         if (!res.ok) {
           const retryable = res.status === 429 || res.status >= 500;
-          lastErr = new Error(`${model} HTTP ${res.status}: ${body.slice(0, 300)}`);
+          lastErr = new Error(`${model} HTTP ${res.status}: ${body.replace(/\s+/g, " ").slice(0, 400)}`);
+          if (!retryable || attempt === 3) errors.push(lastErr.message);
           if (retryable && attempt < 3) {
             await sleep(15000 * attempt);
             continue;
@@ -167,7 +195,7 @@ async function callGemini(prompt) {
       }
     }
   }
-  throw lastErr || new Error("Gemini 호출 실패");
+  throw new Error(errors.length ? errors.join("\n      ↳ ") : lastErr?.message || "Gemini 호출 실패");
 }
 
 function extractJsonArray(text) {
@@ -304,6 +332,7 @@ async function main() {
     process.exit(1);
   }
   const today = todayKST();
+  MODELS = await pickModels();
   log(`📅 ${today} 업데이트 시작 · 모델: ${MODELS.join(" → ")}`);
 
   // 1) 기존 데이터: 끝난 행사 정리
@@ -314,6 +343,7 @@ async function main() {
   // 2) 권역별로 새 소식 수집
   const batches = makeBatches();
   let okCalls = 0;
+  const usedModels = new Set();
   let added = 0;
   let updated = 0;
   const rejected = [];
@@ -328,9 +358,14 @@ async function main() {
       const { model, text } = await callGemini(buildPrompt(batch, today, known));
       raw = extractJsonArray(text);
       okCalls++;
+      usedModels.add(model);
       log(`🔎 [${i + 1}/${batches.length}] ${label} — ${model} 응답 ${raw.length}건`);
     } catch (err) {
-      log(`⚠️  [${i + 1}/${batches.length}] ${label} — 실패: ${err.message}`);
+      log(`⚠️  [${i + 1}/${batches.length}] ${label} — 실패:\n      ↳ ${err.message}`);
+      if (okCalls === 0 && i >= 1) {
+        log("⛔ 처음 두 권역이 모두 실패해서 나머지는 건너뛸게요. (설정·요금제 문제일 가능성이 커요)");
+        break;
+      }
       continue;
     }
 
@@ -394,7 +429,7 @@ async function main() {
     meta: {
       ...activitiesData.meta,
       lastUpdated: nowKSTIso(),
-      collector: `Gemini API (${MODELS[0]}) · GitHub Actions`,
+      collector: `Gemini API (${[...usedModels].join(", ")}) · GitHub Actions`,
       updateSchedule: "매일 오전 07:00 (KST)",
     },
     activities: list,
