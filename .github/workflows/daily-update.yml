@@ -1,14 +1,14 @@
-name: 매일 아침 나들이 소식 업데이트 & 배포
+name: GitHub Pages 배포
 
+# 매일 아침 Claude 예약 작업이 data/activities.json 을 갱신해 main 에 push 하면
+# 이 워크플로가 자동으로 홈페이지를 다시 배포해요.
 on:
-  schedule:
-    - cron: "0 22 * * *" # 매일 07:00 KST (UTC 22:00). GitHub 사정에 따라 몇 분~수십 분 늦을 수 있어요.
-  workflow_dispatch: # Actions 탭에서 "Run workflow" 로 바로 실행
   push:
-    branches: [main] # 코드·디자인을 고치면 바로 다시 배포
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -17,11 +17,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  update:
-    name: Gemini로 새 소식 모으기
-    if: github.event_name != 'push'
+  deploy:
+    name: 데이터 검증 후 배포
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -29,39 +30,8 @@ jobs:
         with:
           node-version: 22
 
-      - name: 새 소식 수집 (Gemini API + Google 검색)
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: node scripts/update_activities.mjs
-
       - name: 데이터 검증
         run: node scripts/validate_data.mjs
-
-      - name: 바뀐 데이터 커밋
-        run: |
-          git config user.name "eunsol-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/activities.json
-          if git diff --cached --quiet; then
-            echo "바뀐 내용이 없어요."
-          else
-            git commit -m "data: $(TZ=Asia/Seoul date +%F) 나들이 소식 업데이트"
-            git push
-          fi
-
-  deploy:
-    name: GitHub Pages 배포
-    needs: update
-    if: ${{ !cancelled() && (needs.update.result == 'success' || needs.update.result == 'skipped') }}
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
 
       - name: 공개할 파일만 모으기
         run: |
