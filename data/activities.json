@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-20T07:21:00+09:00",
+    "lastUpdated": "2026-12-21T06:54:56+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1204,6 +1204,34 @@
         "미션투어"
       ],
       "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "auto-0d9eebd788",
+      "title": "2027 얼음나라 화천 산천어축제",
+      "sido": "강원특별자치도",
+      "sigungu": "화천군",
+      "driveMinutes": 118,
+      "category": "festival",
+      "categoryLabel": "축제·행사",
+      "targetAudience": "전 연령",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-31",
+      "fee": "유료 (얼음낚시·체험별 요금 상이, 공식 홈페이지 확인)",
+      "reservationMethod": "프로그램별 예약·현장 접수 방법은 공식 홈페이지 확인 (문의 1688-3005)",
+      "location": "강원특별자치도 화천군 화천읍 산천어길 79 (화천천 일원)",
+      "organizer": "화천군 · 재단법인 나라",
+      "summary": "꽁꽁 언 화천천 위에서 산천어 얼음낚시와 맨손잡기, 얼음썰매·눈썰매·아이스 봅슬레이까지 즐길 수 있는 대표 겨울축제예요. 실내 얼음조각광장도 함께 열리니 아이 방한 준비를 단단히 하고 가 보세요.",
+      "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3",
+      "imageKey": "festival",
+      "tags": [
+        "겨울축제",
+        "얼음낚시",
+        "눈썰매",
+        "얼음조각"
+      ],
+      "updatedAt": "2026-12-21"
     }
   ]
 }
