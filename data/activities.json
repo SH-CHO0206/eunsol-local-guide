@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-21T06:54:56+09:00",
+    "lastUpdated": "2026-12-22T06:49:33+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1232,6 +1232,62 @@
         "얼음조각"
       ],
       "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "auto-195218665a",
+      "title": "여의도 한강공원 눈썰매장 (2026~2027 겨울)",
+      "sido": "서울특별시",
+      "sigungu": "영등포구",
+      "driveMinutes": 28,
+      "category": "nature",
+      "categoryLabel": "공원·자연·나들이",
+      "targetAudience": "영유아·어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2026-12-31",
+      "endDate": "2027-02-14",
+      "fee": "6,000원 (전 연령 동일, 36개월 미만 증빙 시 무료·슬로프 이용 불가, 감면 대상 별도)",
+      "reservationMethod": "사전 예약 없이 현장 방문·현장 접수 (09:00~17:00, 12:00~13:00 슬로프 정비, 휴무 없음 / 기상에 따라 개장일 변동 가능)",
+      "location": "서울 영등포구 여의도동 82-9 여의도한강공원 수영장 부지",
+      "organizer": "서울특별시 미래한강본부",
+      "summary": "따뜻한 날씨로 개장이 12월 31일로 미뤄진 한강 눈썰매장이에요. 큰 아이용 대형 슬로프와 6세 미만 소형 슬로프가 따로 있어 형제자매가 함께 타기 좋고, 예약 없이 바로 가면 돼요.",
+      "url": "https://hangang.seoul.go.kr/www/contents/757.do?mid=506",
+      "imageKey": "nature",
+      "tags": [
+        "눈썰매",
+        "겨울방학",
+        "한강",
+        "현장접수"
+      ],
+      "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "auto-2a972d0353",
+      "title": "2026 횡성 트윙클 크리스마스가든 축제",
+      "sido": "강원특별자치도",
+      "sigungu": "횡성군",
+      "driveMinutes": 105,
+      "category": "festival",
+      "categoryLabel": "축제·행사",
+      "targetAudience": "전 연령",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-27",
+      "fee": "입장 무료 (마켓·먹거리 등 상품 구매는 별도)",
+      "reservationMethod": "별도 예약 안내 없음, 매일 17:00~21:00 현장 방문 (문의 033-808-8007)",
+      "location": "강원특별자치도 횡성군 횡성읍 문예로 75 횡성문화체육공원 일원 (부대행사 횡성 3·1공원)",
+      "organizer": "(재)횡성문화관광재단",
+      "summary": "하얀 트리숲과 별빛 게이트, 눈사람 포토존이 반짝이는 크리스마스 마을이 저녁마다 열려요. 크리스마스 체험과 겨울간식 굽기도 있어 성탄 연휴 가족 나들이로 딱이에요.",
+      "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=4181749",
+      "imageKey": "festival",
+      "tags": [
+        "무료",
+        "크리스마스",
+        "야간",
+        "포토존"
+      ],
+      "updatedAt": "2026-12-22"
     }
   ]
 }
