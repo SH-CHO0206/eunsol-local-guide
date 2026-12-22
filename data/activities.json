@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-22T06:49:33+09:00",
+    "lastUpdated": "2026-12-23T07:04:52+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1288,6 +1288,62 @@
         "포토존"
       ],
       "updatedAt": "2026-12-22"
+    },
+    {
+      "id": "auto-7d29f88242",
+      "title": "용산어린이정원 겨울 나들이 (예약 없이 무료 입장)",
+      "sido": "서울특별시",
+      "sigungu": "용산구",
+      "driveMinutes": 20,
+      "category": "nature",
+      "categoryLabel": "공원·자연·나들이",
+      "targetAudience": "영유아·어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "상시운영",
+      "startDate": "2026-12-23",
+      "endDate": "2027-12-31",
+      "fee": "무료",
+      "reservationMethod": "사전 예약 없이 운영시간 내 자유 입장 (어린이 축구장·야구장·테니스장은 별도 예약, 문의 070-8833-5800)",
+      "location": "서울특별시 용산구 한강대로38길 21",
+      "organizer": "용산어린이정원",
+      "summary": "도심 한가운데 넓은 잔디와 산책길이 펼쳐진 정원이라 추운 날에도 가볍게 걷기 좋아요. 어린이 도서관 '용산서가'와 스탬프 투어, 빛 전시도 있어 실내외를 오가며 즐길 수 있어요. 화~일 운영(토요일은 밤 9시까지), 월요일은 쉬어요.",
+      "url": "https://yongsanparkstory.kr/",
+      "imageKey": "nature",
+      "tags": [
+        "무료",
+        "예약불필요",
+        "산책",
+        "어린이도서관"
+      ],
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "id": "auto-1a61da80cc",
+      "title": "2027 철원 한탄강 얼음트레킹 축제",
+      "sido": "강원특별자치도",
+      "sigungu": "철원군",
+      "driveMinutes": 112,
+      "category": "festival",
+      "categoryLabel": "축제·행사",
+      "targetAudience": "전 연령",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-14",
+      "fee": "10,000원 (철원사랑상품권 5,000원 환급, 2026년 기준 · 2027년 요금은 공지 확인)",
+      "reservationMethod": "별도 예약 안내 없음, 현장 매표 (문의 033-455-7072)",
+      "location": "강원특별자치도 철원군 동송읍 장흥리 725 한탄강 물윗길 트레킹 코스 일원",
+      "organizer": "(재)철원문화재단",
+      "summary": "꽁꽁 언 한탄강 협곡 위를 부교와 얼음길로 걸으며 주상절리 절경을 볼 수 있는 겨울 축제예요. 눈썰매장과 겨울 체험도 함께 열려 아이와 따뜻하게 챙겨 입고 가기 좋아요.",
+      "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1882134",
+      "imageKey": "festival",
+      "tags": [
+        "겨울축제",
+        "트레킹",
+        "눈썰매",
+        "얼음"
+      ],
+      "updatedAt": "2026-12-23"
     }
   ]
 }
