@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-23T07:04:52+09:00",
+    "lastUpdated": "2026-12-24T06:59:41+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1344,6 +1344,62 @@
         "얼음"
       ],
       "updatedAt": "2026-12-23"
+    },
+    {
+      "id": "auto-8e8e0657df",
+      "title": "뚝섬 한강공원 눈썰매장 (2026~2027 시즌)",
+      "sido": "서울특별시",
+      "sigungu": "광진구",
+      "driveMinutes": 30,
+      "category": "nature",
+      "categoryLabel": "공원·자연·나들이",
+      "targetAudience": "어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2026-12-31",
+      "endDate": "2027-02-14",
+      "fee": "6,000원 (연령 무관, 36개월 미만 무료·슬로프 이용 불가)",
+      "reservationMethod": "사전 예약 없이 현장 매표",
+      "location": "서울 광진구 자양동 112 뚝섬한강공원 수영장 내",
+      "organizer": "서울특별시 미래한강본부",
+      "summary": "한강을 바라보며 신나게 미끄러져 내려오는 서울시 대표 겨울 눈썰매장이에요. 주말·공휴일에도 문을 열고, 날씨에 따라 개장일이 바뀔 수 있으니 나서기 전에 한 번 확인해 주세요.",
+      "url": "https://www.seoul.go.kr/story/skate/pc.html",
+      "imageKey": "nature",
+      "tags": [
+        "눈썰매",
+        "겨울방학",
+        "한강",
+        "야외"
+      ],
+      "updatedAt": "2026-12-24"
+    },
+    {
+      "id": "auto-ab15d2c152",
+      "title": "목동 실내아이스링크 (겨울방학 연장 운영)",
+      "sido": "서울특별시",
+      "sigungu": "양천구",
+      "driveMinutes": 38,
+      "category": "public",
+      "categoryLabel": "공공시설·통합예약",
+      "targetAudience": "어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "상시운영",
+      "startDate": "2026-12-24",
+      "endDate": "2027-12-31",
+      "fee": "평일 어린이 3,000원·청소년 3,500원·성인 4,000원 / 주말·공휴일 3,900원·4,500원·5,200원",
+      "reservationMethod": "현장 이용 (문의 02-2649-8454~6)",
+      "location": "서울 양천구 안양천로 939 (오목교역 3번 출구 도보 12분)",
+      "organizer": "서울시설공단",
+      "summary": "날씨 걱정 없이 실내에서 스케이트를 즐길 수 있는 공공 아이스링크예요. 방학 중(1월 28일까지)에는 오전 10시 10분부터 문을 열어 아이와 함께 넉넉히 탈 수 있어요.",
+      "url": "https://www.seoul.go.kr/story/skate/pc.html",
+      "imageKey": "public",
+      "tags": [
+        "스케이트",
+        "실내",
+        "겨울방학",
+        "저렴한 요금"
+      ],
+      "updatedAt": "2026-12-24"
     }
   ]
 }
