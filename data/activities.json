@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-24T06:59:41+09:00",
+    "lastUpdated": "2026-12-25T06:54:55+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1400,6 +1400,90 @@
         "저렴한 요금"
       ],
       "updatedAt": "2026-12-24"
+    },
+    {
+      "id": "auto-4acd5018b9",
+      "title": "동대문구 장안1수변공원 무료 눈썰매장 (2026~2027 겨울)",
+      "sido": "서울특별시",
+      "sigungu": "동대문구",
+      "driveMinutes": 35,
+      "category": "festival",
+      "categoryLabel": "축제·행사",
+      "targetAudience": "영유아·어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2026-12-29",
+      "endDate": "2027-02-10",
+      "fee": "무료 (썰매 대여 포함, 일부 체험시설 유료)",
+      "reservationMethod": "예약 없이 현장 이용 (매주 월요일 휴장, 문의 동대문구 체육진흥과 02-2127-4709)",
+      "location": "서울 동대문구 장안동 19-6 장안1수변공원 일대",
+      "organizer": "동대문구청",
+      "summary": "겨울방학 동안 동네 공원에 문을 여는 무료 눈썰매장이에요. 부모와 아이가 함께 탈 수 있는 2인용 얼음 슬로프도 있어서 온 가족이 가볍게 다녀오기 좋아요.",
+      "url": "https://www.ddm.go.kr/www/index.do",
+      "imageKey": "festival",
+      "tags": [
+        "무료",
+        "눈썰매",
+        "겨울방학",
+        "가족"
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "auto-c1e4ab9d00",
+      "title": "서울역사박물관 어린이박물관 (한양 역사 놀이 체험)",
+      "sido": "서울특별시",
+      "sigungu": "종로구",
+      "driveMinutes": 30,
+      "category": "kids",
+      "categoryLabel": "어린이·체험",
+      "targetAudience": "어린이(6~13세)·보호자 동반",
+      "isKidsFriendly": true,
+      "scheduleType": "상시운영",
+      "startDate": "2026-12-25",
+      "endDate": "2027-12-31",
+      "fee": "무료",
+      "reservationMethod": "온라인 사전예약(이용일 7일 전 14시부터, 서울역사박물관 어린이박물관 누리집·서울시 공공서비스예약) + 회차별 일부 현장접수, 월요일·1월 1일 휴관",
+      "location": "서울 종로구 새문안로 55 서울역사박물관",
+      "organizer": "서울역사박물관",
+      "summary": "조선 한양의 거리와 생활을 직접 만지고 놀면서 배우는 무료 어린이박물관이에요. 회차별 예약제라 붐비지 않게 둘러볼 수 있고, 아이와 보호자가 꼭 함께 입장해야 해요.",
+      "url": "https://museum.seoul.go.kr/chd/index.do",
+      "imageKey": "kids",
+      "tags": [
+        "무료",
+        "역사체험",
+        "실내",
+        "사전예약"
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "auto-735a4bad04",
+      "title": "당진시 삼선산수목원 (무료 숲 나들이)",
+      "sido": "충청남도",
+      "sigungu": "당진시",
+      "driveMinutes": 90,
+      "category": "nature",
+      "categoryLabel": "공원·자연·나들이",
+      "targetAudience": "전 연령",
+      "isKidsFriendly": true,
+      "scheduleType": "상시운영",
+      "startDate": "2026-12-25",
+      "endDate": "2027-12-31",
+      "fee": "무료",
+      "reservationMethod": "관람은 예약 없이 방문 (산림교육 프로그램은 당진시 평생학습포털 '배움나루'에서 신청), 월요일·1월 1일·설·추석 당일 휴무",
+      "location": "충남 당진시 고대면 삼선산수목원길 79",
+      "organizer": "당진시 삼선산수목원",
+      "summary": "입장료 없이 숲길을 산책할 수 있는 시립 수목원이에요. 겨울(12~2월)에는 오전 9시부터 오후 5시까지 열어서 당진 나들이 길에 아이와 바람 쐬러 들르기 좋아요.",
+      "url": "https://www.dangjin.go.kr/samsun/sub01_01.do",
+      "imageKey": "nature",
+      "tags": [
+        "무료",
+        "수목원",
+        "숲산책",
+        "당진"
+      ],
+      "updatedAt": "2026-12-25"
     }
   ]
 }
