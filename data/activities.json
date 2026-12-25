@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-25T06:54:55+09:00",
+    "lastUpdated": "2026-12-26T07:06:27+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1484,6 +1484,62 @@
         "당진"
       ],
       "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "auto-797cdda84e",
+      "title": "전곡선사박물관 교류전 《오스트로네시아의 의복》",
+      "sido": "경기도",
+      "sigungu": "연천군",
+      "driveMinutes": 105,
+      "category": "kids",
+      "categoryLabel": "어린이·체험",
+      "targetAudience": "전 연령",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2026-12-01",
+      "endDate": "2027-03-31",
+      "fee": "무료",
+      "reservationMethod": "개인 관람은 예약 없이 방문 (단체는 사전 예약)",
+      "location": "경기도 연천군 전곡읍 평화로443번길 2 전곡선사박물관 B1 기획전시실",
+      "organizer": "경기문화재단 전곡선사박물관",
+      "summary": "대만 원주민족이 나무껍질과 실로 옷을 짓던 이야기를 만나는 전시예요. 전통의복을 입은 인형도 구경하고, 수피포·한지·삼베를 만져 보며 간단한 베 짜기 체험도 할 수 있어요.",
+      "url": "https://jgpm.ggcf.kr/exhibitions/115",
+      "imageKey": "kids",
+      "tags": [
+        "무료",
+        "실내",
+        "박물관",
+        "직조 체험"
+      ],
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "auto-b4509cc590",
+      "title": "서대문자연사박물관 상설·특별전시 관람",
+      "sido": "서울특별시",
+      "sigungu": "서대문구",
+      "driveMinutes": 35,
+      "category": "kids",
+      "categoryLabel": "어린이·체험",
+      "targetAudience": "영유아·어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "상시운영",
+      "startDate": "2026-12-26",
+      "endDate": "2027-12-31",
+      "fee": "어린이(5~12세) 3,000원, 청소년 4,000원, 어른 7,000원 / 4세 이하·서대문구민 무료",
+      "reservationMethod": "개인은 현장 발권(사전 예매 없음), 단체는 홈페이지 단체관람 예약",
+      "location": "서울특별시 서대문구 연희로32길 51",
+      "organizer": "서대문구 / 서대문자연사박물관",
+      "summary": "공룡과 지구, 생명의 역사를 한 번에 둘러볼 수 있는 구립 자연사박물관이에요. 추운 날 실내에서 아이와 함께 자연 이야기를 나누기 좋고, 월요일·1월 1일·설날은 쉬어요.",
+      "url": "https://namu.sdm.go.kr/web/main/main",
+      "imageKey": "kids",
+      "tags": [
+        "실내",
+        "공룡",
+        "자연사",
+        "겨울방학"
+      ],
+      "updatedAt": "2026-12-26"
     }
   ]
 }
