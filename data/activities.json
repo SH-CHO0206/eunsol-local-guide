@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-27T06:59:32+09:00",
+    "lastUpdated": "2026-12-28T07:00:20+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -941,21 +941,21 @@
       "targetAudience": "전 연령",
       "isKidsFriendly": true,
       "scheduleType": "기간한정",
-      "startDate": "2027-01-09",
-      "endDate": "2027-01-25",
-      "fee": "낚시터 유료 / 초가집 놀이터·일부 체험 무료~소액",
-      "reservationMethod": "홍천강 꽁꽁축제 공식 홈페이지 안내 및 현장 발권",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-24",
+      "fee": "유료 (프로그램별 요금은 공식 홈페이지 확인, 가족 실내낚시터 낚싯대 무료 대여)",
+      "reservationMethod": "공식 홈페이지 안내 확인 후 현장 이용 (문의 033-439-5800)",
       "location": "강원 홍천군 홍천읍 홍천강변 일원",
       "organizer": "홍천군 / 홍천문화재단",
       "summary": "인삼송어 얼음낚시, 실내 가족 낚시터(어린이 안전 체험), 맨손잡기, 눈썰매, 초가집 전통 놀이터를 한 번에 즐기는 강원 대표 겨울축제.",
-      "url": "https://www.hongcheonicefestival.kr",
+      "url": "https://xn--9y5b95fmvab9w.kr/Home/H60000/festival",
       "imageKey": "festival",
       "tags": [
         "실내가족낚시터",
         "눈썰매",
         "홍천군대표축제"
       ],
-      "updatedAt": "2026-12-18"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "seoul-yongsan-nmc-kids",
@@ -1258,34 +1258,6 @@
         "겨울방학",
         "한강",
         "현장접수"
-      ],
-      "updatedAt": "2026-12-22"
-    },
-    {
-      "id": "auto-2a972d0353",
-      "title": "2026 횡성 트윙클 크리스마스가든 축제",
-      "sido": "강원특별자치도",
-      "sigungu": "횡성군",
-      "driveMinutes": 105,
-      "category": "festival",
-      "categoryLabel": "축제·행사",
-      "targetAudience": "전 연령",
-      "isKidsFriendly": true,
-      "scheduleType": "기간한정",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-27",
-      "fee": "입장 무료 (마켓·먹거리 등 상품 구매는 별도)",
-      "reservationMethod": "별도 예약 안내 없음, 매일 17:00~21:00 현장 방문 (문의 033-808-8007)",
-      "location": "강원특별자치도 횡성군 횡성읍 문예로 75 횡성문화체육공원 일원 (부대행사 횡성 3·1공원)",
-      "organizer": "(재)횡성문화관광재단",
-      "summary": "하얀 트리숲과 별빛 게이트, 눈사람 포토존이 반짝이는 크리스마스 마을이 저녁마다 열려요. 크리스마스 체험과 겨울간식 굽기도 있어 성탄 연휴 가족 나들이로 딱이에요.",
-      "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=4181749",
-      "imageKey": "festival",
-      "tags": [
-        "무료",
-        "크리스마스",
-        "야간",
-        "포토존"
       ],
       "updatedAt": "2026-12-22"
     },
