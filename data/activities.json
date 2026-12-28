@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-28T07:00:20+09:00",
+    "lastUpdated": "2026-12-29T06:55:16+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1596,6 +1596,62 @@
         "겨울방학"
       ],
       "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "auto-71757caeae",
+      "title": "국립현대미술관 과천 어린이미술관 《오~감각미술관》",
+      "sido": "경기도",
+      "sigungu": "과천시",
+      "driveMinutes": 15,
+      "category": "kids",
+      "categoryLabel": "어린이·체험",
+      "targetAudience": "영유아·어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2026-04-30",
+      "endDate": "2027-02-21",
+      "fee": "무료",
+      "reservationMethod": "운영시간 화~일 10:00~18:00(월요일 휴관), 관람·예약 안내는 국립현대미술관 홈페이지 확인 / 문의 02-2188-6000",
+      "location": "경기도 과천시 광명로 313 (국립현대미술관 과천관)",
+      "organizer": "국립현대미술관",
+      "summary": "눈·코·입·귀·손, 다섯 가지 감각을 모두 써서 현대미술을 만나는 참여형 어린이 전시예요. 정해진 동선 없이 소리와 그림자, 작품 안아보기 같은 놀이를 아이 속도대로 즐길 수 있고 무료예요.",
+      "url": "https://www.mcst.go.kr/kor/s_culture/culture/cultureView.jsp?pSeq=69033",
+      "imageKey": "kids",
+      "tags": [
+        "무료",
+        "실내",
+        "미술",
+        "겨울방학"
+      ],
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "auto-26e1076cda",
+      "title": "안양천생태이야기관 겨울방학 철새탐조",
+      "sido": "경기도",
+      "sigungu": "안양시",
+      "driveMinutes": 28,
+      "category": "nature",
+      "categoryLabel": "공원·자연·나들이",
+      "targetAudience": "어린이",
+      "isKidsFriendly": true,
+      "scheduleType": "정기모집",
+      "startDate": "2026-12-01",
+      "endDate": "2027-02-28",
+      "fee": "3,000원 (사전 입금, 현장 납부 불가)",
+      "reservationMethod": "안양천생태이야기관 홈페이지 프로그램 신청 또는 전화 선착순 접수(회차당 20명) / 세부 일정은 매월 중순 홈페이지 공지",
+      "location": "경기도 안양시 동안구 시민대로 235 (안양천생태이야기관)",
+      "organizer": "안양시 (안양천생태이야기관)",
+      "summary": "겨울이면 안양천에 찾아오는 철새를 아이와 함께 망원경으로 관찰해 보는 토요일 오전 탐조 프로그램이에요. 초등학생 이상이 참여할 수 있고, 매달 중순 다음 달 일정이 올라오니 미리 확인해 두면 좋아요.",
+      "url": "https://www.anyang.go.kr/river/contents.do?key=1983",
+      "imageKey": "nature",
+      "tags": [
+        "철새",
+        "생태체험",
+        "토요일",
+        "겨울방학"
+      ],
+      "updatedAt": "2026-12-29"
     }
   ]
 }
