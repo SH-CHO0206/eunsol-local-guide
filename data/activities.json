@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-29T06:55:16+09:00",
+    "lastUpdated": "2026-12-30T06:50:05+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1652,6 +1652,34 @@
         "겨울방학"
       ],
       "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "auto-c280188ce9",
+      "title": "마포구립 작은도서관 2027 겨울방학 어린이 강좌 (그림책 마음여행·어린이작업실 모야 등)",
+      "sido": "서울특별시",
+      "sigungu": "마포구",
+      "driveMinutes": 32,
+      "category": "library",
+      "categoryLabel": "도서관·교육",
+      "targetAudience": "어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-29",
+      "fee": "무료",
+      "reservationMethod": "마포구립도서관 누리집 작은도서관 강좌 신청 (선착순, 정원 마감 시 대기접수)",
+      "location": "마포구 내 작은도서관 (성산글마루·해오름·초록숲 작은도서관 등)",
+      "organizer": "마포구립도서관",
+      "summary": "방학 동안 동네 작은도서관에서 그림책으로 마음을 들여다보고, 만들기 작업실에서 손으로 뚝딱뚝딱 무언가를 만들어 볼 수 있어요. 강좌마다 대상 학년과 정원이 달라서 미리 목록을 보고 신청하면 좋아요.",
+      "url": "https://mplib.mapo.go.kr/libsmall/PGM3021/lectureList.do",
+      "imageKey": "library",
+      "tags": [
+        "겨울방학",
+        "작은도서관",
+        "무료",
+        "초등"
+      ],
+      "updatedAt": "2026-12-30"
     }
   ]
 }
