@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-30T06:50:05+09:00",
+    "lastUpdated": "2026-12-31T07:00:39+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1680,6 +1680,62 @@
         "초등"
       ],
       "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "auto-f306764b05",
+      "title": "파주 조리도서관 겨울 미션 탐험 'SOS! 지구 귀환 프로젝트'",
+      "sido": "경기도",
+      "sigungu": "파주시",
+      "driveMinutes": 72,
+      "category": "library",
+      "categoryLabel": "도서관·교육",
+      "targetAudience": "어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-24",
+      "fee": "무료 (재료비 없음)",
+      "reservationMethod": "사전 신청 없이 운영 기간 중 10:00~17:00 어린이자료실 현장 참여 (선착순 50명, 문의 031-944-2945)",
+      "location": "경기 파주시 조리읍 내산길 29 조리도서관 2층 어린이자료실",
+      "organizer": "파주시 조리도서관",
+      "summary": "도서관 곳곳에 숨겨진 단서를 찾고 책 속 정보를 활용해 우주에서 지구로 돌아오는 미션을 푸는 방탈출 같은 체험이에요. 예약 없이 들러서 아이와 함께 탐정처럼 도서관을 누벼 보기 좋아요.",
+      "url": "https://lib.paju.go.kr/jrlib/lectureDetail.do?lectureIdx=58826",
+      "imageKey": "library",
+      "tags": [
+        "겨울방학",
+        "도서관",
+        "무료",
+        "현장참여"
+      ],
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "id": "auto-0697f935e2",
+      "title": "파주 법원도서관 겨울독서교실 '나도 어린이 아나운서!'",
+      "sido": "경기도",
+      "sigungu": "파주시",
+      "driveMinutes": 72,
+      "category": "library",
+      "categoryLabel": "도서관·교육",
+      "targetAudience": "어린이",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
+      "fee": "무료 (재료비 없음)",
+      "reservationMethod": "파주시 도서관 누리집 온라인 선착순 접수 (2026.12.30 09:00~2027.1.19 18:00, 정원 10명·대기 5명, 비고란에 예비 학년 기재)",
+      "location": "경기 파주시 법원읍 사임당로 947 법원도서관 2층 문화교실",
+      "organizer": "파주시 법원도서관",
+      "summary": "새 학기를 앞둔 예비 초등 2~4학년이 아나운서 선생님과 함께 긴장 푸는 법과 말하기 기본기를 배우고 자기소개 발표까지 해 보는 시간이에요. 촬영용 휴대폰이나 카메라를 챙겨 가면 돼요.",
+      "url": "https://lib.paju.go.kr/bwlib/lectureDetail.do?lectureIdx=58846",
+      "imageKey": "library",
+      "tags": [
+        "겨울방학",
+        "독서교실",
+        "말하기",
+        "무료"
+      ],
+      "updatedAt": "2026-12-31"
     }
   ]
 }
