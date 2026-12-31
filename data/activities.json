@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2026-12-31T07:00:39+09:00",
+    "lastUpdated": "2027-01-01T06:54:12+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -550,33 +550,6 @@
         "빙어낚시",
         "피자만들기",
         "연말불꽃쇼"
-      ],
-      "updatedAt": "2026-12-18"
-    },
-    {
-      "id": "gg-paju-unjeong",
-      "title": "파주 운정호수공원 빛·문화 행사 & 파주시 공공 체험",
-      "sido": "경기도",
-      "sigungu": "파주시",
-      "driveMinutes": 72,
-      "category": "nature",
-      "categoryLabel": "공원·자연·나들이",
-      "targetAudience": "전 연령",
-      "isKidsFriendly": true,
-      "scheduleType": "기간한정",
-      "startDate": "2026-10-31",
-      "endDate": "2026-12-31",
-      "fee": "무료",
-      "reservationMethod": "자유 관람 (일부 도서관·체험 프로그램은 경기공유서비스 예약)",
-      "location": "경기 파주시 소리천로 운정호수공원 일대",
-      "organizer": "파주시",
-      "summary": "연말까지 이어지는 운정호수공원 야경·빛 산책 코스와 인근 파주 공공도서관·헤이리 겨울방학 어린이 실내 체험 연계.",
-      "url": "https://www.paju.go.kr",
-      "imageKey": "nature",
-      "tags": [
-        "호수공원",
-        "야경",
-        "무료산책"
       ],
       "updatedAt": "2026-12-18"
     },
@@ -1736,6 +1709,62 @@
         "무료"
       ],
       "updatedAt": "2026-12-31"
+    },
+    {
+      "id": "auto-0bc8b32179",
+      "title": "서울생활사박물관 기획전 《육아, 가족의 성장》 & 어린이체험실 '옴팡'",
+      "sido": "서울특별시",
+      "sigungu": "노원구",
+      "driveMinutes": 48,
+      "category": "kids",
+      "categoryLabel": "어린이·체험",
+      "targetAudience": "영유아·어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2026-11-06",
+      "endDate": "2027-03-28",
+      "fee": "무료 (관람·옴팡·겨울방학 가족 프로그램 모두 무료)",
+      "reservationMethod": "기획전은 예약 없이 관람 / 어린이체험실 '옴팡'은 관람일 14일 전 오전 9시부터 서울시 공공서비스예약 사전예약 / 겨울방학 가족 프로그램(1/13~15, 1/20~22)은 1월 7일 16시까지 선착순 신청",
+      "location": "서울 노원구 동일로174길 27 (태릉입구역 5·6번 출구 도보 3분)",
+      "organizer": "서울역사박물관 (서울생활사박물관)",
+      "summary": "엄마·아빠, 할머니·할아버지 시절의 육아 이야기를 둘러보고 말뚝박기·공기놀이·팽이치기 같은 옛 놀이를 아이와 함께 해 볼 수 있는 무료 전시예요. 36개월 이상 어린이를 위한 체험실 '옴팡'과 초등 가족 대상 겨울방학 프로그램도 있어 하루 나들이로 좋아요.",
+      "url": "https://mediahub.seoul.go.kr/archives/2020456",
+      "imageKey": "kids",
+      "tags": [
+        "무료",
+        "실내",
+        "옛놀이",
+        "겨울방학"
+      ],
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "auto-0f0867fe90",
+      "title": "2026 서울빛초롱축제 (청계천)",
+      "sido": "서울특별시",
+      "sigungu": "중구",
+      "driveMinutes": 25,
+      "category": "festival",
+      "categoryLabel": "축제·행사",
+      "targetAudience": "전 연령",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-31",
+      "fee": "무료",
+      "reservationMethod": "예약 없이 현장 관람 (매일 18:00~23:00)",
+      "location": "서울 청계광장~삼일교 약 1.2km 구간 (청계천 일대)",
+      "organizer": "서울특별시",
+      "summary": "청계천을 따라 1.2km 이어지는 빛 조형물 산책길로, 아이들이 좋아하는 캐릭터 빛 조형물과 포토존이 곳곳에 있어요. 저녁 6시부터 밤 11시까지 무료로 즐길 수 있으니 따뜻하게 입고 가족 산책 나서 보세요.",
+      "url": "https://mediahub.seoul.go.kr/archives/2020342",
+      "imageKey": "festival",
+      "tags": [
+        "무료",
+        "야간",
+        "빛축제",
+        "산책"
+      ],
+      "updatedAt": "2027-01-01"
     }
   ]
 }
