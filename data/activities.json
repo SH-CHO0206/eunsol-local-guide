@@ -3,7 +3,7 @@
     "title": "은솔이의 우리 동네 나들이 · 서초동 2시간권 지자체 서비스 모음",
     "origin": "서울특별시 서초구 서초동",
     "maxDriveMinutes": 120,
-    "lastUpdated": "2027-01-01T06:54:12+09:00",
+    "lastUpdated": "2027-01-02T06:59:24+09:00",
     "collector": "Claude 예약 작업 (웹 검색)",
     "updateSchedule": "매일 오전 07:00 (KST)"
   },
@@ -1765,6 +1765,62 @@
         "산책"
       ],
       "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "auto-90aaea7533",
+      "title": "고대 이집트 특별전 〈미라, 봉인된 신비〉 (예술의전당 서울서예박물관)",
+      "sido": "서울특별시",
+      "sigungu": "서초구",
+      "driveMinutes": 5,
+      "category": "kids",
+      "categoryLabel": "어린이·체험",
+      "targetAudience": "전 연령",
+      "isKidsFriendly": true,
+      "scheduleType": "기간한정",
+      "startDate": "2026-12-11",
+      "endDate": "2027-04-11",
+      "fee": "유료 · 성인 22,000원 / 청소년 17,000원 / 어린이 15,000원",
+      "reservationMethod": "온라인 예매(네이버 예약·카카오톡 예약하기·NOL 티켓·티켓링크) 또는 현장 매표소 · 10:00~19:00(입장 마감 18:00), 월요일 휴관",
+      "location": "서울특별시 서초구 남부순환로 2406 예술의전당 서울서예박물관 제1~3전시실",
+      "organizer": "(주)이엔에이파트너스 주관 · 예술의전당 서울서예박물관",
+      "summary": "미국 브루클린 박물관이 소장한 진짜 미라와 고대 이집트 유물을 가까이서 만나 보는 특별전이에요. 전체관람가라 아이와 함께 고대 문명 탐험을 떠나기 좋고, 월요일은 쉬어요.",
+      "url": "https://www.sac.or.kr/site/main/show/show_view?SN=78073",
+      "imageKey": "kids",
+      "tags": [
+        "특별전",
+        "실내",
+        "역사",
+        "겨울방학"
+      ],
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "auto-c31f9143cf",
+      "title": "한성백제박물관 상설전시 새단장 재개관",
+      "sido": "서울특별시",
+      "sigungu": "송파구",
+      "driveMinutes": 25,
+      "category": "kids",
+      "categoryLabel": "어린이·체험",
+      "targetAudience": "어린이·가족",
+      "isKidsFriendly": true,
+      "scheduleType": "상시운영",
+      "startDate": "2026-12-22",
+      "endDate": "2027-12-31",
+      "fee": "무료 (상설전시실)",
+      "reservationMethod": "예약 없이 현장 관람 · 09:00~19:00(11~2월 주말·공휴일은 18:00까지), 월요일 휴관 / 문의 02-2152-5800",
+      "location": "서울특별시 송파구 위례성대로 71",
+      "organizer": "서울특별시 한성백제박물관",
+      "summary": "개관 14년 만에 상설전시를 새로 꾸며 프로젝션 영상과 만져 보는 전시물이 늘었어요. 곳곳의 '키득키득' 코너에서 아이 눈높이로 백제 이야기를 찾아볼 수 있어 무료 실내 나들이로 좋아요.",
+      "url": "https://baekjemuseum.seoul.go.kr/contents.jsp?mpid=SBM0202000000",
+      "imageKey": "kids",
+      "tags": [
+        "무료",
+        "실내",
+        "역사",
+        "박물관"
+      ],
+      "updatedAt": "2027-01-02"
     }
   ]
 }
